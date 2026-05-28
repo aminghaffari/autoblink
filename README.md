@@ -66,7 +66,7 @@ Supported hardware:
 ## Roadmap
 
 - [x] Initial architecture
-- [ ] GPS simulator
+- [x] GPS simulator
 - [ ] ESP32 integration
 - [ ] CAN Bus communication
 - [ ] Android Auto support
